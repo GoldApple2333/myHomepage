@@ -32,7 +32,7 @@ jobs:
         run: npm ci
 
       - name: Build static site
-        run: npm run build -- --base-href /myHomepage/
+        run: npm run build -- --base-href /
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
