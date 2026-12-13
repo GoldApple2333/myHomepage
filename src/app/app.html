@@ -6,17 +6,15 @@
       <a href="#articles">文章</a>
       <a href="#about">关于</a>
     </nav>
-    <div class="social-menu">
-      <button class="header-note" type="button" aria-haspopup="true" aria-controls="social-links" [attr.aria-expanded]="socialOpen()" (click)="toggleSocialMenu()">
-        我们的社交媒体 <span aria-hidden="true">⌄</span>
-      </button>
-      <div class="social-dropdown" id="social-links" [class.is-visible]="socialOpen()" [attr.aria-hidden]="!socialOpen()">
-        <div class="social-item"><span class="avatar avatar-apple"><span>G</span><img src="https://unavatar.io/bilibili/479167887" alt="" (error)="onAvatarError($event)"></span><span>金苹果</span><a href="https://space.bilibili.com/479167887?spm_id_from=333.337.0.0" target="_blank" rel="noopener noreferrer" (click)="closeSocialMenu()">哔哩哔哩 ↗</a></div>
-        <div class="social-item"><span class="avatar avatar-summer"><span>V</span><img src="https://unavatar.io/bilibili/476367743" alt="" (error)="onAvatarError($event)"></span><span>维夏</span><a href="https://space.bilibili.com/476367743?spm_id_from=333.337.search-card.all.click" target="_blank" rel="noopener noreferrer" (click)="closeSocialMenu()">哔哩哔哩 ↗</a></div>
-        <div class="social-item"><span class="avatar avatar-maple"><span>M</span><img src="https://unavatar.io/bilibili/381681935" alt="" (error)="onAvatarError($event)"></span><span>慕枫</span><a href="https://space.bilibili.com/381681935?spm_id_from=333.337.search-card.all.click" target="_blank" rel="noopener noreferrer" (click)="closeSocialMenu()">哔哩哔哩 ↗</a></div>
-        <div class="social-item"><span class="avatar avatar-fog"><span>F</span><img src="https://unavatar.io/bilibili/3493276313192543" alt="" (error)="onAvatarError($event)"></span><span>雾</span><a href="https://space.bilibili.com/3493276313192543" target="_blank" rel="noopener noreferrer" (click)="closeSocialMenu()">哔哩哔哩 ↗</a></div>
+    <details class="social-menu">
+      <summary class="header-note">我们的社交媒体 <span aria-hidden="true">⌄</span></summary>
+      <div class="social-dropdown" id="social-links">
+        <div class="social-item"><span class="avatar avatar-apple"><span>G</span><img src="https://unavatar.io/bilibili/479167887" alt="" (error)="onAvatarError($event)"></span><span>金苹果</span><a href="https://space.bilibili.com/479167887?spm_id_from=333.337.0.0" target="_blank" rel="noopener noreferrer">哔哩哔哩 ↗</a></div>
+        <div class="social-item"><span class="avatar avatar-summer"><span>V</span><img src="https://unavatar.io/bilibili/476367743" alt="" (error)="onAvatarError($event)"></span><span>维夏</span><a href="https://space.bilibili.com/476367743?spm_id_from=333.337.search-card.all.click" target="_blank" rel="noopener noreferrer">哔哩哔哩 ↗</a></div>
+        <div class="social-item"><span class="avatar avatar-maple"><span>M</span><img src="https://unavatar.io/bilibili/381681935" alt="" (error)="onAvatarError($event)"></span><span>慕枫</span><a href="https://space.bilibili.com/381681935?spm_id_from=333.337.search-card.all.click" target="_blank" rel="noopener noreferrer">哔哩哔哩 ↗</a></div>
+        <div class="social-item"><span class="avatar avatar-fog"><span>F</span><img src="https://unavatar.io/bilibili/3493276313192543" alt="" (error)="onAvatarError($event)"></span><span>雾</span><a href="https://space.bilibili.com/3493276313192543" target="_blank" rel="noopener noreferrer">哔哩哔哩 ↗</a></div>
       </div>
-    </div>
+    </details>
   </header>
 
   <main id="top">
